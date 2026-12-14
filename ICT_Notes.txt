@@ -1,0 +1,5 @@
+Packet Switching: Packet switching breaks data into small chunks called packets that travel independently across a network and reassemble at the destination, making data transfer faster and more resilient.
+
+Encryption: Encryption scrambles readable data into ciphertext using cryptographic keys so unauthorized parties cannot understand it even if intercepted.
+
+Bandwidth: Bandwidth measures the maximum amount of data a communication channel can transfer within a given time period.
